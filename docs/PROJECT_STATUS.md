@@ -5,10 +5,10 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5.5"
+version: "0.5.6"
 owner: repository-governance
 lifecycle_state: validation
-last_reviewed: "2026-10-01"
+last_reviewed: "2026-12-01"
 review_cycle: milestone
 ---
 
@@ -25,7 +25,7 @@ linked canonical documents govern when they differ from this summary.
 ```json
 {
   "project": "OSI-PIA",
-  "as_of": "2026-10-01",
+  "as_of": "2026-12-01",
   "overall_authority": "working",
   "overall_status": "proposed",
   "production_participant_processing": "not_authorized",
@@ -35,7 +35,7 @@ linked canonical documents govern when they differ from this summary.
     "real_participant_projection": "not_authorized",
     "real_organizational_projection": "not_authorized"
   },
-  "current_focus": "governed artifact metadata, capability infrastructure publication, semantic discoverability, literature positioning, standards interoperability, and machine participation conformance",
+  "current_focus": "labor-market access and mobility, evidence-grounded capability, human identity boundaries, publication stewardship, standards interoperability, and machine participation conformance",
   "canonical_sources": [
     "README.md",
     "ROADMAP.md",
@@ -50,7 +50,7 @@ linked canonical documents govern when they differ from this summary.
 
 ## Current Public Status
 
-As of September 2026, OSI-PIA has an active public GitHub Pages site, a
+As of December 2026, OSI-PIA has an active public GitHub Pages site, a
 published public article series, documentation assurance records, registry and
 link validation, and an enabled public discussion channel. The project remains
 an active research and development system. It is not a production hiring,
@@ -74,6 +74,8 @@ evidence, translation, recognition, deployment, and governance. Publication
 remains a supporting explanation layer and does not promote exploratory
 research into canonical authority.
 
+Three additional public articles extend this work. *The Economy Is Doing Fine. For Whom?* examines the difference between labor-market stability and access to opportunity. *Being Seen Is Not the Same as Being Defined* and *The Profile Is Not the Person* examine the limits of capability interpretation, personal identity, and human agency. Their developmental interaction proposals remain research hypotheses, not validated interventions. These articles remain supporting explanations of active research and do not promote exploratory work into canonical authority.
+
 Artifact metadata is now governed through a versioned machine-readable contract
 and validator-backed controlled vocabularies. Publication creation follows a
 documented, reusable template path for individual articles and article series;
@@ -81,7 +83,7 @@ metadata remains an interface for interpretation, not a substitute for human
 review or stewardship.
 
 The project now maintains a living [Project Bibliography](publications/PROJECT_BIBLIOGRAPHY.md)
-with 41 article-cited source locators and seven research-candidate sources for
+with 49 article-cited source locators and seven research-candidate sources for
 PIA and OSI positioning. A working [Literature-Positioning Matrix](https://github.com/Dingus-McGuillacutty/OSI-PIA-clean/blob/main/active-research/methodology/LITERATURE_POSITIONING_MATRIX.md)
 and accompanying [PIA/OSI positioning notes](https://github.com/Dingus-McGuillacutty/OSI-PIA-clean/blob/main/active-research/notes/PIA_OSI_LITERATURE_POSITIONING_NOTES.md)
 separate established findings, recombination, and open propositions; they do
