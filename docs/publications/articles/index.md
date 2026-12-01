@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.7"
+version: "1.8"
 owner: publication-stewardship
 description: "Public essays about professional identity, demonstrated capability, evidence-grounded evaluation, skills-based hiring, ATS and resume translation failure, organizational capability, open-skills and LER interoperability, and human-centered AI."
 ---
@@ -32,6 +32,9 @@ AI-assisted interpretation.
 - [Temporal Authority](2026-09-16_temporal-authority.html)
 - [Capability Infrastructure Should Belong to the People It Describes](2026-09-16_capability-infrastructure-belongs-to-people.html)
 - [You Can't Find Work, and Companies Can't Find Workers, Because the Labor Market Can't Read People](2026-10-01_labor-market-cant-read-people.html)
+- [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html)
+- [Being Seen Is Not the Same as Being Defined](2026-11-24_being-seen-is-not-the-same-as-being-defined.html)
+- [The Profile Is Not the Person](2026-11-24_the-profile-is-not-the-person.html)
 
 ## Related Capability Evidence Systems Articles
 

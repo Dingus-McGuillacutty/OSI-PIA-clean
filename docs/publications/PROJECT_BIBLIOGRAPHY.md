@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.3"
+version: "0.4"
 owner: publication-stewardship
 lifecycle_state: stewardship
 last_reviewed: "2026-09-16"
@@ -62,9 +62,9 @@ the OSI-PIA formulation is either novel or already established.
 
 **Bibliography review date:** 2026-09-16  
 **Source scope:** public article citations in the clean repository  
-**Article-cited source locators indexed:** 41
+**Article-cited source locators indexed:** 49
 **Research-candidate source locators indexed:** 7
-**Total external source locators indexed:** 48
+**Total external source locators indexed:** 56
 
 ## Article citation map
 
@@ -80,6 +80,9 @@ the OSI-PIA formulation is either novel or already established.
 | [When the Gate Is Right and Still Wrong](articles/2026-09-11_when-the-gate-is-right-and-still-wrong.md) | Repository-access and machine-security source |
 | [Temporal Authority](articles/2026-09-16_temporal-authority.md) | Temporal validity, temporal jurisdiction, and capability-state transition sources |
 | [Capability Infrastructure Should Belong to the People It Describes](articles/2026-09-16_capability-infrastructure-belongs-to-people.md) | Open Skills/LER, digital credentials, capability portability, mobility, and organizational conversion sources |
+| [The Economy Is Doing Fine. For Whom?](articles/2026-11-24_the-economy-is-doing-fine-for-whom.md) | Federal Reserve and Bureau of Labor Statistics sources on labor-market conditions and mobility |
+| [Being Seen Is Not the Same as Being Defined](articles/2026-11-24_being-seen-is-not-the-same-as-being-defined.md) | Conceptual sources on human classification and algorithmic identity |
+| [The Profile Is Not the Person](articles/2026-11-24_the-profile-is-not-the-person.md) | UNESCO and NIST guidance on human autonomy and AI risk |
 
 ## Research, policy, and primary guidance
 
@@ -92,13 +95,21 @@ the OSI-PIA formulation is either novel or already established.
 | `src-005` | [Stanford HAI — AI hiring tools and systemic rejection](https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection) | False Negative Machine |
 | `src-006` | [IBM — enterprise AI adoption report](https://newsroom.ibm.com/2024-01-10-Data-Suggests-Growth-in-Enterprise-Adoption-of-AI-is-Due-to-Widespread-Deployment-by-Early-Adopters) | False Negative Machine |
 | `src-007` | [U.S. EEOC — assessing adverse impact of software and AI](https://www.eeoc.gov/select-issues-assessing-adverse-impact-software-algorithms-and-artificial-intelligence-used-employment) | False Negative Machine |
-| `src-008` | [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | False Negative Machine; What OSI Is Trying to Measure |
+| `src-008` | [NIST — AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | False Negative Machine; What OSI Is Trying to Measure; The Profile Is Not the Person |
 | `src-009` | [American Bar Association — AI hiring discrimination claims](https://www.americanbar.org/groups/business_law/resources/business-law-today/2026-june/ai-hiring-discrimination-claims-employers/) | False Negative Machine |
 | `src-010` | [Reuters — Workday California AI-bias lawsuit coverage](https://www.reuters.com/legal/government/workday-must-face-california-lawsuit-over-ai-bias-job-screening-tools-2026-06-22/) | False Negative Machine |
 | `src-011` | [Springer — article 10.1007/s41469-025-00197-1](https://link.springer.com/article/10.1007/s41469-025-00197-1) | Real Capability vs. Manufactured Polish |
 | `src-012` | [World Economic Forum — Chief People Officers Outlook](https://www.weforum.org/publications/chief-people-officers-outlook-september-2025/) | Hidden Workers; Wrong Metrics; What OSI Is Trying to Measure |
 | `src-013` | [SHRM — AI for recruitment and workforce planning](https://www.shrm.org/topics-tools/flagships/ai-hi/activating-ai-for-smarter-recruitment-workforce-planning) | Wrong Metrics; What OSI Is Trying to Measure |
 | `src-014` | [Anthropic — threat intelligence report](https://www.anthropic.com/threat-intelligence-report-september-2026) | When the Gate Is Right and Still Wrong |
+| `src-049` | [Federal Reserve Board — “The Economic Outlook and Some Thoughts on Labor Market Dynamism”](https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm) | The Economy Is Doing Fine. For Whom? |
+| `src-050` | [Federal Reserve Bank of Kansas City — “The Low-Hire, Low-Fire Labor Market Is Calm but Fragile”](https://www.kansascityfed.org/research/economic-bulletin/the-low-hire-low-fire-labor-market-is-calm-but-fragile/) | The Economy Is Doing Fine. For Whom? |
+| `src-051` | [U.S. Bureau of Labor Statistics — “Job Openings and Labor Turnover — September 2026”](https://www.bls.gov/news.release/archives/jolts_11032026.htm) | The Economy Is Doing Fine. For Whom? |
+| `src-052` | [Federal Reserve Bank of Dallas — “Climbing the Employment Ladder Tough When Bottom Rung Is Broken”](https://www.dallasfed.org/research/economics/2026/0526) | The Economy Is Doing Fine. For Whom? |
+| `src-053` | [Federal Reserve Bank of St. Louis — “It’s (Still) the Business Cycle: Young Adult Workers in a ‘Low-Hire, Low-Fire’ Labor Market”](https://www.stlouisfed.org/on-the-economy/2026/jun/its-still-business-cycle-young-adult-workers-low-hire-low-fire-labor-market) | The Economy Is Doing Fine. For Whom? |
+| `src-054` | [Oxford Academic — Ian Hacking, “The Looping Effects of Human Kinds”](https://academic.oup.com/book/26284/chapter/194529638) | Being Seen Is Not the Same as Being Defined |
+| `src-055` | [Theory, Culture & Society — John Cheney-Lippold, “A New Algorithmic Identity: Soft Biopolitics and the Modulation of Control”](https://doi.org/10.1177/0263276411424420) | Being Seen Is Not the Same as Being Defined |
+| `src-056` | [UNESCO — Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) | The Profile Is Not the Person |
 
 ## Hiring, ATS, and labor-market commentary
 
@@ -172,6 +183,11 @@ ranking and does not imply that the source has been reviewed.
 | `src-009` | Professional or legal analysis | `cited-unassessed` |
 | `src-010`, `src-021`, `src-027`, `src-029`, `src-032` | Journalism or general-interest reporting | `cited-unassessed` |
 | `src-013`, `src-014` | Institutional or practitioner guidance | `cited-unassessed` |
+| `src-049`, `src-050`, `src-052`, `src-053` | Federal Reserve institutional research or commentary | `cited-unassessed` |
+| `src-051` | Primary statistical release | `cited-unassessed` |
+| `src-054` | Theoretical book chapter | `cited-unassessed` |
+| `src-055` | Scholarly journal article | `cited-unassessed` |
+| `src-056` | Intergovernmental ethics guidance | `cited-unassessed` |
 | `src-015`, `src-016`, `src-017`, `src-018`, `src-019`, `src-020`, `src-022`, `src-023`, `src-024`, `src-026`, `src-030`, `src-031` | Practitioner, vendor, or conceptual commentary | `cited-unassessed` |
 | `src-033`, `src-036`, `src-037`, `src-039` | Peer-reviewed scholarly research or meta-analysis | `unread` |
 | `src-034` | Scholarly article / repository copy | `unread` |

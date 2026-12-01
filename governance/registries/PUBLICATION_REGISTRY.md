@@ -4,7 +4,7 @@ domain: shared
 layer: governance
 authority: canonical
 status: active
-version: "2.8"
+version: "2.9"
 owner: repository-governance
 ---
 
@@ -43,6 +43,9 @@ Registry.
 | `publication-article-temporal-authority-001` | Temporal Authority | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.2` | [Temporal Authority](../../docs/publications/articles/2026-09-16_temporal-authority.md) | `standard-publication-001` |
 | `publication-article-capability-infrastructure-people-001` | Capability Infrastructure Should Belong to the People It Describes | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.2` | [Capability Infrastructure Should Belong to the People It Describes](../../docs/publications/articles/2026-09-16_capability-infrastructure-belongs-to-people.md) | `standard-publication-001`<br>`principle-shared-human-centered-capability-infrastructure-001`<br>`research-pia-ler-open-skills-crosswalk-001` |
 | `publication-article-capability-infrastructure-gap-001` | You Can't Find Work, and Companies Can't Find Workers, Because the Labor Market Can't Read People | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.4` | [Labor Market Can't Read People](../../docs/publications/articles/2026-10-01_labor-market-cant-read-people.md) | `standard-publication-001` |
+| `publication-article-economic-stasis-001` | The Economy Is Doing Fine. For Whom? | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.2` | [The Economy Is Doing Fine. For Whom?](../../docs/publications/articles/2026-11-24_the-economy-is-doing-fine-for-whom.md) | `standard-publication-001` |
+| `publication-article-being-seen-not-defined-001` | Being Seen Is Not the Same as Being Defined | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.2` | [Being Seen Is Not the Same as Being Defined](../../docs/publications/articles/2026-11-24_being-seen-is-not-the-same-as-being-defined.md) | `standard-publication-001` |
+| `publication-article-profile-not-person-001` | The Profile Is Not the Person | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.1` | [The Profile Is Not the Person](../../docs/publications/articles/2026-11-24_the-profile-is-not-the-person.md) | `standard-publication-001` |
 | `publication-brief-independent-convergence-open-skills-ler-001` | Project History Brief: Independent Convergence with the Open Skills / LER Field | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.1` | [Independent Convergence with the Open Skills / LER Field](../../docs/publications/briefs/2026-09-16_independent-convergence-open-skills-ler.md) | `standard-publication-001`<br>`publication-project-bibliography-001`<br>`research-pia-ler-open-skills-crosswalk-001`<br>`principle-shared-human-centered-capability-infrastructure-001` |
 | `publication-template-guide-001` | Publication Template Guide | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `1.0` | [Publication Template Guide](../../docs/publications/templates/README.md) | `standard-publication-001` |
 | `publication-project-bibliography-001` | OSI-PIA Project Bibliography | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.3` | [Project Bibliography](../../docs/publications/PROJECT_BIBLIOGRAPHY.md) | `standard-publication-001` |
