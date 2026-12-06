@@ -22,6 +22,8 @@ The documentation boundary and research standards are defined in
 - [`RESEARCH_BACKLOG.md`](RESEARCH_BACKLOG.md) holds early ideas that are not
   yet mature enough to become numbered research questions.
 
+- [`constitutional-review/`](constitutional-review/README.md) contains the working constitutional review package and its findings.
+
 ## Ontology boundary
 
 Research may propose, test, challenge, or refine concepts. Canonical concept
