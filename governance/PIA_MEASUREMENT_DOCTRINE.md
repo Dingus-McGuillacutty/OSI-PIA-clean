@@ -137,6 +137,10 @@ Where appropriate, participants should be able to review relevant evidence, prov
 
 Participant input does not automatically override conflicting evidence, but it must remain representable and distinguishable within the evidence record.
 
+### Relationship to the PIA Hippocratic Principle
+
+The [proposed PIA Hippocratic Principle](PIA_HIPPOCRATIC_PRINCIPLE.md) defines ethical boundaries for participant-centered representation and interpretation. This doctrine defines epistemic and interpretive boundaries for evidence and conclusions. They are complementary and distinct; the cross-reference does not resolve either artifact's formal authority or establish a dependency between them.
+
 ## Provisionality and correction
 
 Assessments are provisional statements based on current evidence.
