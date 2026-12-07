@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: validation
 ---
@@ -22,7 +22,7 @@ The December 7, 2026 constitutional-review update records the original author's 
 | Principle | Intended responsibility |
 |---|---|
 | OSI Hippocratic Principle | Ethical boundaries for organizational observation, diagnosis, and intervention. |
-| PIA Hippocratic Principle | Ethical boundaries for participant-centered representation and interpretation. |
+| [PIA Hippocratic Principle](../../../governance/PIA_HIPPOCRATIC_PRINCIPLE.md) | Ethical boundaries for participant-centered representation and interpretation. |
 | PIA Measurement Doctrine | Epistemic and interpretive boundaries for assessing evidence and expressing conclusions. |
 
 The shared foundations identified are human agency, evidence integrity, bounded authority, and accountable judgment. The principles reinforce one another without being interchangeable or making either OSI or PIA inherit its ethical authority from the other.
@@ -59,7 +59,7 @@ This is a working assessment of review progress, not a formal transition authori
 
 ## Remaining reconciliation work
 
-1. Locate the current document home and supporting historical governance record for the PIA Hippocratic Principle. A targeted search of the public Principle Registry and GitHub code index did not locate a PIA Hippocratic artifact; this is a locator gap, not evidence that it does not exist.
+1. Locate the historical source document and supporting governance record for the PIA Hippocratic Principle. A targeted search of the public Principle Registry and GitHub code index did not locate the historical artifact. A proposed working scope draft has since been placed in the public governance directory; it is a current working home, not evidence that the historical source or promotion record was recovered.
 2. Examine the intended dependency direction among the three principles, ADR-PIA-0001, and subordinate artifacts. Do not reverse a dependency solely from current wording; record the governing rationale.
 3. Establish each artifact's present authority, status, and version through the existing governance process. Preserve historical uncertainty where the original promotion record cannot be recovered.
 4. Distinguish later Behavioral Capability Inference additions to the Measurement Doctrine from the enduring principles they implement. Change content only if a specific conflict is established.
@@ -67,11 +67,11 @@ This is a working assessment of review progress, not a formal transition authori
 
 ## Limits
 
-Author testimony establishes the author's design intent. It does not independently verify historical promotion, resolve every registry relationship, establish the current location of the PIA Hippocratic Principle, or validate every implementation. This record creates no authority.
+Author testimony establishes the author's design intent. It does not independently verify historical promotion, resolve every registry relationship, recover the original PIA Hippocratic Principle source, or validate every implementation. The linked public draft is proposed and creates no promoted authority.
 
 ## Provenance
 
 - **Source update:** “Author clarification and authority reconciliation,” supplied in the project conversation on 2026-12-07 (Library snapshot `Pasted text(20261207-200630).txt`, created 20:06:30 UTC).
 - **Historical source synthesis:** [Historical Source Reconstruction Progress](../HISTORICAL_SOURCE_RECONSTRUCTION_PROGRESS.md).
 - **Related finding:** [CR-008](CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md).
-- **Revision history:** 2026-12-07 — initial working record from the supplied source batch.
+- **Revision history:** 2026-12-07 — initial working record from the supplied source batch; updated to distinguish the new proposed public scope draft from the unrecovered historical source.
