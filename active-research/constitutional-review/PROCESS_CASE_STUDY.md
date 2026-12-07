@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -56,6 +56,14 @@ The analysis is qualitative and descriptive. It does not measure participants or
 - These mechanisms concern the evolution of governed knowledge. They do not, by themselves, establish institutional authority or prove that safeguards work in practice.
 - The discussion preserved a possible no-change outcome while leaving practical sufficiency as a research question.
 
+## Subsequent documentary investigation
+
+The review continued beyond the initial conversation. The [Historical Source Reconstruction Progress Record](HISTORICAL_SOURCE_RECONSTRUCTION_PROGRESS.md) preserves two December 7 updates in chronological order: first, recovery of the original repository's indexed decisions and assurance history; second, more specific tracing of the PIA Measurement Doctrine and Assurance Architecture discrepancies.
+
+This later work shows the review changing its account as evidence was recovered. It distinguished D-01's unresolved authority and dependency history from D-02's increasingly supported documentation-stewardship explanation, and identified D-03 as corrected in the published register but not yet formally closed. It also preserved a missing historical source reference and the boundary created by an inaccessible restricted local development archive.
+
+These updates extend the process case beyond the human-AI discussion. They document source recovery, comparison, reconsideration, and revised research priorities. They do not independently establish the completeness of the historical audit, the authority of the specific disputed artifacts, or the practical sufficiency of constitutional safeguards.
+
 ## Limits and alternative explanations
 
 This single retrospective case cannot establish:
@@ -91,4 +99,4 @@ Such work should use appropriately scoped records and consent where human-subjec
 - **Source crosswalk:** See CR-008 for the governing documents, authority/status distinctions, and open validation questions.
 - **Review contributors:** User and AI assistant.
 - **Status:** Working research object; not independently validated or promoted.
-- **Revision history:** 2026-12-06 - initial retrospective process trace.
+- **Revision history:** 2026-12-06 - initial retrospective process trace; 2026-12-07 - added subsequent documentary investigation and its limits.
