@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -57,6 +57,12 @@ The separate [process case study](../PROCESS_CASE_STUDY.md) records this sequenc
 | [OSI Assurance Architecture](../../../docs/architecture/Assurance_Architecture.md), artifact `architecture-assurance-001` | Architecture Registry says canonical/active; document body says Working Architecture, v0.1 | Assurance dimensions; Provenance and Epistemic Integrity; Rule for future components | Partial, with status conflict | Provides a component-level assurance pattern with ethics, audit, traceability, uncertainty, and inspectable reasoning. | Document/registry status mismatch must be reconciled. Component assurance is not a complete test of constitutional restraint or participant autonomy. |
 | [OSI Hippocratic Principle](../../../governance/OSI%20Hippocratic%20Principle.md), artifact principle-osi-hippocratic-001 | Canonical; active; unversioned | Diagnostic, not coercive; Minimum necessary observation; Protection against automated harm; Core constraint | Direct | Rejects coercive or punitive use, limits unnecessary observation, and requires human review and a meaningful opportunity to challenge consequential interpretations. | OSI principle; does not by itself establish the sufficiency of PIA controls or prove implementation. |
 | [PIA Measurement Doctrine](../../../governance/PIA_MEASUREMENT_DOCTRINE.md), artifact principle-pia-measurement-001 | Registry says canonical/active; document body says Governance Draft | Participant agency; Provisionality and correction; Human accountability; Prohibited interpretations | Direct, with status conflict | Treats participants as active contributors and protects against person scoring and permanent identity claims. | Authority/status mismatch between document and registry must be reconciled before relying on it as settled canonical authority. |
+
+## Historical continuity evidence
+
+The [Historical Source Reconstruction Progress Record](../HISTORICAL_SOURCE_RECONSTRUCTION_PROGRESS.md) preserves a December 7 investigation of the original repository and the clean release. The supplied updates report that the original ADR index's six decisions are accounted for in the clean-release index, that ten stable architectural principles were retained, and that Knowledge Management Governance predates the clean release. They also report recovered assurance certification and promotion records, while distinguishing those records from proof that the specific v0.1 Assurance Architecture document was itself promoted.
+
+For CR-008, this is evidence to examine when assessing the continuity and provenance of restraint mechanisms. It does not establish practical sufficiency, resolve the PIA Measurement Doctrine's promotion history, or prove that a particular constitutional protection was implemented. The historical reports also identify an unresolved reference to a human-machine epistemics working paper and note that the accessible original remote may not contain the restricted local development archive.
 
 ## Existing mechanisms
 
