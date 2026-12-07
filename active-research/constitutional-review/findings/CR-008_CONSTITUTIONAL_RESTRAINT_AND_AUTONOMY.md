@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.3.0"
+version: "0.4.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -56,6 +56,7 @@ The separate [process case study](../PROCESS_CASE_STUDY.md) records this sequenc
 | [Congruence Protocol](../../../governance/CONGRUENCE_PROTOCOL_WORKING.md) | Working draft; v0.1 | Purpose; Validation Domains; Knowledge Lifecycle | Direct as a working method | Calls for compatibility review across human, governance, and other domains before knowledge advances. | Brief working draft; not a promoted standard and not sufficient evidence of practical effectiveness. |
 | [OSI Assurance Architecture](../../../docs/architecture/Assurance_Architecture.md), artifact `architecture-assurance-001` | Architecture Registry says canonical/active; document body says Working Architecture, v0.1 | Assurance dimensions; Provenance and Epistemic Integrity; Rule for future components | Partial, with status conflict | Provides a component-level assurance pattern with ethics, audit, traceability, uncertainty, and inspectable reasoning. | Document/registry status mismatch must be reconciled. Component assurance is not a complete test of constitutional restraint or participant autonomy. |
 | [OSI Hippocratic Principle](../../../governance/OSI%20Hippocratic%20Principle.md), artifact principle-osi-hippocratic-001 | Canonical; active; unversioned | Diagnostic, not coercive; Minimum necessary observation; Protection against automated harm; Core constraint | Direct | Rejects coercive or punitive use, limits unnecessary observation, and requires human review and a meaningful opportunity to challenge consequential interpretations. | OSI principle; does not by itself establish the sufficiency of PIA controls or prove implementation. |
+| [Proposed PIA Hippocratic Principle](../../../governance/PIA_HIPPOCRATIC_PRINCIPLE.md), artifact principle-pia-hippocratic-001 | Working; proposed; v0.1.0 | Scope and relationship to PIA Measurement Doctrine | Direct evidence of author clarification; current draft is not historical source recovery | Defines an ethical boundary for participant-centered representation and interpretation, distinct from the Doctrine's evidentiary and interpretive role. | Proposed articulation based on author clarification; historical original and promotion record remain unlocated, and this draft creates no promoted authority. |
 | [PIA Measurement Doctrine](../../../governance/PIA_MEASUREMENT_DOCTRINE.md), artifact principle-pia-measurement-001 | Registry says canonical/active; document body says Governance Draft | Participant agency; Provisionality and correction; Human accountability; Prohibited interpretations | Direct, with status conflict | Treats participants as active contributors and protects against person scoring and permanent identity claims. | Authority/status mismatch between document and registry must be reconciled before relying on it as settled canonical authority. |
 
 ## Historical continuity evidence
@@ -64,7 +65,7 @@ The [Historical Source Reconstruction Progress Record](../HISTORICAL_SOURCE_RECO
 
 For CR-008, this is evidence to examine when assessing the continuity and provenance of restraint mechanisms. It does not establish practical sufficiency, resolve the PIA Measurement Doctrine's promotion history, or prove that a particular constitutional protection was implemented. The historical reports also identify an unresolved reference to a human-machine epistemics working paper and note that the accessible original remote may not contain the restricted local development archive.
 
-The later [D-01 author clarification record](D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) adds the author's confirmation, as recorded in the supplied review update, that the OSI Hippocratic Principle, PIA Hippocratic Principle, and PIA Measurement Doctrine are complementary and have distinct responsibilities. This narrows D-01's substantive design question. The authority, dependency, and historical-promotion record remains open.
+The later [D-01 author clarification record](D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) adds the author's confirmation, as recorded in the supplied review update, that the OSI Hippocratic Principle, PIA Hippocratic Principle, and PIA Measurement Doctrine are complementary and have distinct responsibilities. A proposed public [PIA Hippocratic Principle draft](../../../governance/PIA_HIPPOCRATIC_PRINCIPLE.md) now records that scope; it is not represented as recovery of the historical source or as promoted authority. D-01's authority, dependency, and historical-promotion questions remain open.
 
 ## Existing mechanisms
 
@@ -115,9 +116,9 @@ These are research questions, not proposed controls. Evidence should be collecte
 
 - **Seed:** User-provided review discussion and subsequent reframing in the current project conversation, 2026-12-06.
 - **Review contributors:** User and AI assistant; the interaction itself is recorded as process evidence, not independent validation.
-- **Sources reviewed:** OSI Constitution; Foundational OSI Principles; Governance Model; Governance Model Ratification Review; Knowledge Lifecycle; Knowledge Management Governance; working Congruence Protocol; Assurance Architecture; OSI Hippocratic Principle; PIA Measurement Doctrine; relevant registry entries.
+- **Sources reviewed:** OSI Constitution; Foundational OSI Principles; Governance Model; Governance Model Ratification Review; Knowledge Lifecycle; Knowledge Management Governance; working Congruence Protocol; Assurance Architecture; OSI Hippocratic Principle; proposed PIA Hippocratic Principle scope draft; PIA Measurement Doctrine; relevant registry entries.
 - **Related research object:** [Constitutional Review as a Recursive Governance Case Study](../PROCESS_CASE_STUDY.md).
 - **Related decisions or findings:** Governance Model Ratification Review; review protocol and findings register in this package.
-- **Revision history:** 2026-12-06 - populated from the discussion and initial source crosswalk; 2026-12-07 - added historical continuity and author-clarification evidence; formal disposition remains open.
+- **Revision history:** 2026-12-06 - populated from the discussion and initial source crosswalk; 2026-12-07 - added historical continuity, author-clarification evidence, and a proposed PIA Hippocratic scope draft; formal disposition remains open.
 
 
