@@ -38,7 +38,8 @@ replace them.
 
 ## What belongs here
 
-- the OSI Hippocratic Principle;
+- the [OSI Hippocratic Principle](OSI%20Hippocratic%20Principle.md);
+- the [proposed PIA Hippocratic Principle](PIA_HIPPOCRATIC_PRINCIPLE.md), whose historical source and promotion remain to be reconciled;
 - ethical requirements;
 - human oversight requirements;
 - prohibited uses;
