@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.2.0"
+version: "0.3.0"
 owner: knowledge-governance
 lifecycle_state: formulation
 ---
@@ -30,6 +30,7 @@ This package is working research. It does not amend the OSI Constitution, promot
 - [Review-so-far assessment and discrepancy plan](REVIEW_SO_FAR_AND_DISCREPANCY_PLAN.md) summarizes the current evidence, confirmed metadata conflicts, and proposed follow-up sequence.
 - [Finding template](FINDING_TEMPLATE.md) provides a consistent record for each constitutional review item.
 - [CR-008: Constitutional restraint and individual autonomy](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) contains the current working synthesis; its formal disposition remains open.
+- [D-01 author clarification and authority reconciliation](findings/D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) records the clarified relationship among the OSI and PIA ethical and epistemic principles while preserving the open authority decision.
 
 ## Review principle
 
