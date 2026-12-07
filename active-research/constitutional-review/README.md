@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: formulation
 ---
@@ -26,6 +26,7 @@ This package is working research. It does not amend the OSI Constitution, promot
 - [Review protocol](REVIEW_PROTOCOL.md) defines scope, evidence, and finding dispositions.
 - [Findings register](FINDINGS_REGISTER.md) indexes review questions and their current state.
 - [Process case study](PROCESS_CASE_STUDY.md) treats the review interaction itself as a research object, separate from the substantive CR-008 finding.
+- [Historical source reconstruction progress](HISTORICAL_SOURCE_RECONSTRUCTION_PROGRESS.md) records the December 7 progression from repository comparison to discrepancy-specific source tracing.
 - [Review-so-far assessment and discrepancy plan](REVIEW_SO_FAR_AND_DISCREPANCY_PLAN.md) summarizes the current evidence, confirmed metadata conflicts, and proposed follow-up sequence.
 - [Finding template](FINDING_TEMPLATE.md) provides a consistent record for each constitutional review item.
 - [CR-008: Constitutional restraint and individual autonomy](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) contains the current working synthesis; its formal disposition remains open.
