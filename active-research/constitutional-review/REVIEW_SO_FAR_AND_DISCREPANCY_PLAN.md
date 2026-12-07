@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.2.0"
+version: "0.3.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -13,7 +13,7 @@ lifecycle_state: exploration
 
 ## Purpose and boundary
 
-This record assesses the review package and source crosswalk as they stand on 2026-12-06. It consolidates the present findings, identifies a small number of source and recordkeeping discrepancies, and proposes an order for resolving them. It does not amend a constitutional or governance authority and does not close CR-008.
+This record assesses the review package and source crosswalk as they stand on 2026-12-07. It consolidates the present findings, identifies a small number of source and recordkeeping discrepancies, and proposes an order for resolving them. It does not amend a constitutional or governance authority and does not close CR-008.
 
 The assessment distinguishes (a) conflicts between an artifact and its registry, (b) an error in the review record, (c) intentional differences in authority or lifecycle state, and (d) questions that remain unvalidated. These categories should not be collapsed into a claim that the constitutional architecture is deficient.
 
@@ -35,7 +35,7 @@ The strongest next step is source and registry reconciliation, followed by scope
 
 | ID | Record | Observed discrepancy | Classification | Significance |
 |---|---|---|---|---|
-| D-01 | PIA Measurement Doctrine and ADR-PIA-0001 | The document says "Governance Draft"; the Principle Registry lists `principle-pia-measurement-001` as `canonical` / `active` / unversioned. The ADR says it is governed by the Doctrine, while the registry dependency points in the opposite direction. The original Doctrine also reportedly carried the draft designation. | Confirmed metadata and dependency-direction conflicts; promotion history unresolved | Preserve the Doctrine's substantive protections. Establish the intended authority and dependency history from a traceable decision before changing metadata or dependencies. |
+| D-01 | PIA Measurement Doctrine, ADR-PIA-0001, and related principles | The document says "Governance Draft"; the Principle Registry lists `principle-pia-measurement-001` as `canonical` / `active` / unversioned. The ADR says it is governed by the Doctrine, while the registry dependency points in the opposite direction. Author clarification now confirms the intended complementary relationship among the OSI Hippocratic Principle, PIA Hippocratic Principle, and Measurement Doctrine. | Substantive design intent and congruence supported; metadata, dependency direction, and historical promotion unresolved | Preserve the Doctrine's substantive protections. Locate the PIA Hippocratic artifact and supporting record; establish present authority and dependency rationale through a traceable decision before changing metadata or dependencies. |
 | D-02 | OSI Assurance Architecture | The document says "Working Architecture," v0.1; the Architecture Registry lists `architecture-assurance-001` as `canonical` / `active`, unversioned. Historical reports identify accepted assurance ADRs, certification records, and later assurance documentation. | Confirmed metadata/version mismatch; stewardship explanation strengthened, artifact-level authority still unresolved | Related assurance commitments have stronger historical support, but they do not alone establish promotion of this specific v0.1 document. Reconcile its scope, maturity, version, and relationship to later architecture descriptions. |
 | D-03 | CR-008 findings register | The earlier register understated progress by saying "Source crosswalk underway." The published register now reflects that the initial crosswalk is recorded. | Review-record currency mismatch; correction verified | The correction is present in the public register. A formal closure notation for D-03 remains to be recorded. |
 
@@ -87,11 +87,11 @@ Continue to record how the review question and proposed response changed, includ
 
 ## Current disposition posture
 
-**CR-008 remains in review.** Historical source tracing adds evidence of continuity in accepted decisions, principles, and assurance governance. D-01's authority and dependency history remains unresolved. D-02 now has a stronger stewardship explanation, while the authority and maturity of the specific v0.1 artifact still need reconciliation. D-03's register correction is verified, but formal closure has not been recorded. No additional constitutional provision has been shown necessary; practical sufficiency remains a separate research question.
+**CR-008 remains in review.** Historical source tracing adds evidence of continuity in accepted decisions, principles, and assurance governance. Author clarification supports the intended complementarity and distinct scopes of the three ethical and epistemic principles, narrowing D-01 to authority, dependency, and historical-record reconciliation. The PIA Hippocratic Principle's current document home remains unlocated in the public registry and code search. D-02 now has a stronger stewardship explanation, while the authority and maturity of the specific v0.1 artifact still need reconciliation. D-03's register correction is verified, but formal closure has not been recorded. No additional constitutional provision has been shown necessary; practical sufficiency remains a separate research question.
 
 ## Provenance and revision note
 
-- **Review date:** 2026-12-06.
+- **Review date:** 2026-12-07.
 - **Basis:** Current constitutional-review package, source documents, and relevant registry entries.
 - **Revision:** Initial review-so-far assessment; D-02's mistaken “no registered artifact ID” statement was corrected in CR-008 after checking the Architecture Registry.
 - **Authority:** Working research only; no constitutional or registry status changes are made by this document.
