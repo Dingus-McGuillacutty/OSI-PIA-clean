@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.3.0"
+version: "0.4.0"
 owner: knowledge-governance
 lifecycle_state: formulation
 ---
@@ -38,6 +38,6 @@ The review is itself subject to the Knowledge Lifecycle. A proposed safeguard or
 
 ## Source authorities
 
-The initial source set is maintained in each finding with exact paths, versions or dates, authority status, and the nature of support. Primary references include the OSI Constitution, Governance Model, Knowledge Lifecycle, Knowledge Management Governance, Congruence Protocol, Assurance Architecture, OSI Hippocratic Principle, and PIA Measurement Doctrine.
+The initial source set is maintained in each finding with exact paths, versions or dates, authority status, and the nature of support. Primary references include the OSI Constitution, Governance Model, Knowledge Lifecycle, Knowledge Management Governance, Congruence Protocol, Assurance Architecture, and OSI Hippocratic Principle. PIA sources include the proposed PIA Hippocratic Principle scope draft and PIA Measurement Doctrine; the draft does not establish historical authority.
 
 
