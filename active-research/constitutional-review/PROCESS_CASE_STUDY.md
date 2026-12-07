@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.3.0"
+version: "0.4.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -69,6 +69,8 @@ These updates extend the process case beyond the human-AI discussion. They docum
 A further December 7 update records the author's confirmation that the OSI Hippocratic Principle, PIA Hippocratic Principle, and PIA Measurement Doctrine were designed as complementary principles with distinct scopes. The [D-01 author clarification record](findings/D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) separates this evidence of design intent from the still-open questions of historical promotion, registry dependency direction, and artifact metadata.
 
 This changes the review question: the intended relationship among the principles is no longer treated as unresolved design intent; the remaining issue is how to record present authority and history. The clarification informs the finding but does not authorize promotion or prove practical effectiveness.
+
+A proposed [PIA Hippocratic Principle scope draft](../../governance/PIA_HIPPOCRATIC_PRINCIPLE.md) was then placed in the public governance directory as a working articulation of the clarified scope. The draft is explicitly not represented as the historical source or as promoted authority. This step records how the review's evidence informed a bounded documentation action while preserving unresolved provenance and authority questions.
 
 ## Limits and alternative explanations
 
