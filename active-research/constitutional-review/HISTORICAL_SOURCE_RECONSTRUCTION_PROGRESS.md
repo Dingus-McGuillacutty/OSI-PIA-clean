@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: validation
 ---
@@ -18,6 +18,8 @@ This record preserves two December 7, 2026 research updates in their chronologic
 The investigation is relevant to CR-008 because it asks whether the existing restraint architecture is historically grounded and how its authority is represented. It does not establish practical effectiveness, settle every artifact's authority, or determine whether a constitutional amendment is warranted. The substantive finding remains open in [CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md).
 
 The excerpts were supplied in reverse chronological order in the conversation. Their Library creation times restore the sequence below: the *Original repository investigation* update at 19:23:22 UTC, followed by *Constitutional Review — Section 5* at 19:24:25 UTC.
+
+The December 7 author-clarification update at 20:06:30 UTC is a subsequent research step and is recorded separately in [D-01 — Author Clarification and Authority Reconciliation](findings/D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md). It narrows the design-intent question while leaving artifact authority and history open.
 
 ## Chronological research progression
 
@@ -82,4 +84,4 @@ No authority promotion, metadata correction, dependency reversal, or constitutio
 - **Earlier update:** “Original repository investigation — Governance and architectural decision recovery,” supplied in the project conversation on 2026-12-07; Library snapshot created 19:23:22 UTC.
 - **Later update:** “Constitutional Review — Section 5: Source tracing and discrepancy resolution,” supplied in the project conversation on 2026-12-07; Library snapshot created 19:24:25 UTC.
 - **Related records:** [CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md), [review-so-far assessment](REVIEW_SO_FAR_AND_DISCREPANCY_PLAN.md), and [process case study](PROCESS_CASE_STUDY.md).
-- **Revision history:** 2026-12-07 — initial chronological consolidation of the two supplied research updates.
+- **Revision history:** 2026-12-07 - initial chronological consolidation of the two repository-history updates; added the subsequent author-clarification step.
