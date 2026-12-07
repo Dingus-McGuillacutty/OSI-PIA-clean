@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.2.0"
+version: "0.3.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -64,6 +64,12 @@ This later work shows the review changing its account as evidence was recovered.
 
 These updates extend the process case beyond the human-AI discussion. They document source recovery, comparison, reconsideration, and revised research priorities. They do not independently establish the completeness of the historical audit, the authority of the specific disputed artifacts, or the practical sufficiency of constitutional safeguards.
 
+## Author clarification and narrowed D-01
+
+A further December 7 update records the author's confirmation that the OSI Hippocratic Principle, PIA Hippocratic Principle, and PIA Measurement Doctrine were designed as complementary principles with distinct scopes. The [D-01 author clarification record](findings/D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) separates this evidence of design intent from the still-open questions of historical promotion, registry dependency direction, and artifact metadata.
+
+This changes the review question: the intended relationship among the principles is no longer treated as unresolved design intent; the remaining issue is how to record present authority and history. The clarification informs the finding but does not authorize promotion or prove practical effectiveness.
+
 ## Limits and alternative explanations
 
 This single retrospective case cannot establish:
@@ -99,4 +105,4 @@ Such work should use appropriately scoped records and consent where human-subjec
 - **Source crosswalk:** See CR-008 for the governing documents, authority/status distinctions, and open validation questions.
 - **Review contributors:** User and AI assistant.
 - **Status:** Working research object; not independently validated or promoted.
-- **Revision history:** 2026-12-06 - initial retrospective process trace; 2026-12-07 - added subsequent documentary investigation and its limits.
+- **Revision history:** 2026-12-06 - initial retrospective process trace; 2026-12-07 - added documentary source reconstruction and author clarification with limits.
