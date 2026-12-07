@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.1.0"
+version: "0.2.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -35,11 +35,13 @@ The strongest next step is source and registry reconciliation, followed by scope
 
 | ID | Record | Observed discrepancy | Classification | Significance |
 |---|---|---|---|---|
-| D-01 | PIA Measurement Doctrine | The document says “Governance Draft”; the Principle Registry lists `principle-pia-measurement-001` as `canonical` / `active`. | Confirmed artifact/registry status conflict | Readers cannot reliably determine whether the doctrine is proposed guidance or an active canonical principle. Avoid relying on canonical standing until reconciled. |
-| D-02 | OSI Assurance Architecture | The document says “Working Architecture,” v0.1; the Architecture Registry lists `architecture-assurance-001` as `canonical` / `active`, unversioned. | Confirmed artifact/registry status and version conflict | The source is registered and has a stable ID. The CR-008 crosswalk previously said no ID was identified; that review-record error is corrected in CR-008. The authority/version conflict remains for the relevant steward to resolve. |
-| D-03 | CR-008 and findings register | The register said “Source crosswalk underway” although CR-008 already contained an initial source crosswalk. | Review-record currency mismatch | This understated completed work and obscured the actual outstanding work. The register now says an initial crosswalk is recorded and identifies the open status conflicts and validation question. |
+| D-01 | PIA Measurement Doctrine and ADR-PIA-0001 | The document says "Governance Draft"; the Principle Registry lists `principle-pia-measurement-001` as `canonical` / `active` / unversioned. The ADR says it is governed by the Doctrine, while the registry dependency points in the opposite direction. The original Doctrine also reportedly carried the draft designation. | Confirmed metadata and dependency-direction conflicts; promotion history unresolved | Preserve the Doctrine's substantive protections. Establish the intended authority and dependency history from a traceable decision before changing metadata or dependencies. |
+| D-02 | OSI Assurance Architecture | The document says "Working Architecture," v0.1; the Architecture Registry lists `architecture-assurance-001` as `canonical` / `active`, unversioned. Historical reports identify accepted assurance ADRs, certification records, and later assurance documentation. | Confirmed metadata/version mismatch; stewardship explanation strengthened, artifact-level authority still unresolved | Related assurance commitments have stronger historical support, but they do not alone establish promotion of this specific v0.1 document. Reconcile its scope, maturity, version, and relationship to later architecture descriptions. |
+| D-03 | CR-008 findings register | The earlier register understated progress by saying "Source crosswalk underway." The published register now reflects that the initial crosswalk is recorded. | Review-record currency mismatch; correction verified | The correction is present in the public register. A formal closure notation for D-03 remains to be recorded. |
 
 These are repository metadata and review-record discrepancies. None, by itself, establishes that the constitutional architecture lacks a restraint mechanism.
+
+The [Historical Source Reconstruction Progress Record](HISTORICAL_SOURCE_RECONSTRUCTION_PROGRESS.md) documents the evidence sequence and limits. The original-repository investigation reportedly accounts for six indexed ADRs and ten stable architectural principles, and locates early Knowledge Management Governance and assurance certification records. It also identifies an unresolved reference to `HUMAN_MACHINE_EPISTEMICS_WORKING.md`. These are continuity and provenance leads; a missing source reference or a gap in the accessible remote history does not prove that a decision was lost.
 
 ## Matters that are not discrepancies
 
@@ -48,14 +50,15 @@ These are repository metadata and review-record discrepancies. None, by itself, 
 - The Congruence Protocol is a working draft. Its lower authority is a limitation on reliance, not a contradiction with canonical lifecycle documents.
 - The absence of implementation or outcome evidence is a validation gap, not proof of implementation failure or constitutional deficiency.
 - No amendment being justified yet is a provisional disposition posture, not a finding that the architecture has been conclusively proven adequate.
+- Historical recovery of accepted ADRs and certification records supports examination of continuity, but does not establish that every related document has the same authority or that safeguards work in practice.
 
 ## Follow-up plan
 
 ### 1. Resolve source authority metadata
 
-For D-01 and D-02, the relevant artifact stewards should compare the current documents, registry rows, and governing decision records. For each artifact, record the intended authority, status, and version, then update the document metadata and registry together under the applicable change process. If the registry is wrong, correct it with rationale; if the document is stale, update the document. Do not infer the answer from the registry alone or from the body label alone.
+For D-01 and D-02, the relevant artifact stewards should compare the current documents, registry rows, and governing decision records. For D-01, trace the Doctrine's promotion and correct the dependency direction only after the governing relationship is established. For D-02, distinguish the certified framework and implementation from the specific v0.1 document before deciding whether its metadata, content, or registry entry needs revision. Record the intended authority, status, and version, then update the document and registry together under the applicable change process.
 
-Until that reconciliation is recorded, cite the two artifacts with an explicit status-conflict qualification. Preserve their substantive text as source material where relevant, but do not make an unqualified claim that either status label settles authority.
+Until that reconciliation is recorded, cite the two artifacts with an explicit status-conflict qualification. Preserve the Doctrine's substantive protections and do not make an unqualified claim that a registry label, implementation history, or document header alone settles artifact authority.
 
 ### 2. Keep CR-008 open and update its evidence record
 
@@ -84,7 +87,7 @@ Continue to record how the review question and proposed response changed, includ
 
 ## Current disposition posture
 
-**CR-008 remains in review.** The current source review finds relevant restraint mechanisms in the architecture and does not establish that an additional constitutional provision is necessary. Two source-status conflicts and a corrected crosswalk error require record reconciliation. The practical sufficiency of the mechanisms remains a research question.
+**CR-008 remains in review.** Historical source tracing adds evidence of continuity in accepted decisions, principles, and assurance governance. D-01's authority and dependency history remains unresolved. D-02 now has a stronger stewardship explanation, while the authority and maturity of the specific v0.1 artifact still need reconciliation. D-03's register correction is verified, but formal closure has not been recorded. No additional constitutional provision has been shown necessary; practical sufficiency remains a separate research question.
 
 ## Provenance and revision note
 
