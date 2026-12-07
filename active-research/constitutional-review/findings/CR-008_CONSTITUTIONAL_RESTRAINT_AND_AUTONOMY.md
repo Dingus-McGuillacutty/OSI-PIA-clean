@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.2.0"
+version: "0.3.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -64,6 +64,8 @@ The [Historical Source Reconstruction Progress Record](../HISTORICAL_SOURCE_RECO
 
 For CR-008, this is evidence to examine when assessing the continuity and provenance of restraint mechanisms. It does not establish practical sufficiency, resolve the PIA Measurement Doctrine's promotion history, or prove that a particular constitutional protection was implemented. The historical reports also identify an unresolved reference to a human-machine epistemics working paper and note that the accessible original remote may not contain the restricted local development archive.
 
+The later [D-01 author clarification record](D-01_AUTHOR_CLARIFICATION_AND_AUTHORITY_RECONCILIATION.md) adds the author's confirmation, as recorded in the supplied review update, that the OSI Hippocratic Principle, PIA Hippocratic Principle, and PIA Measurement Doctrine are complementary and have distinct responsibilities. This narrows D-01's substantive design question. The authority, dependency, and historical-promotion record remains open.
+
 ## Existing mechanisms
 
 - **Knowledge Lifecycle:** gates advancement with justified transitions and permits return to earlier states.
@@ -116,6 +118,6 @@ These are research questions, not proposed controls. Evidence should be collecte
 - **Sources reviewed:** OSI Constitution; Foundational OSI Principles; Governance Model; Governance Model Ratification Review; Knowledge Lifecycle; Knowledge Management Governance; working Congruence Protocol; Assurance Architecture; OSI Hippocratic Principle; PIA Measurement Doctrine; relevant registry entries.
 - **Related research object:** [Constitutional Review as a Recursive Governance Case Study](../PROCESS_CASE_STUDY.md).
 - **Related decisions or findings:** Governance Model Ratification Review; review protocol and findings register in this package.
-- **Revision history:** 2026-12-06 — populated from the discussion and initial source crosswalk; formal disposition remains open.
+- **Revision history:** 2026-12-06 - populated from the discussion and initial source crosswalk; 2026-12-07 - added historical continuity and author-clarification evidence; formal disposition remains open.
 
 
