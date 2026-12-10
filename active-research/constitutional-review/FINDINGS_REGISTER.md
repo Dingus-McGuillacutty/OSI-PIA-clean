@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.4.0"
+version: "0.5.0"
 owner: knowledge-governance
 lifecycle_state: formulation
 ---
@@ -15,7 +15,7 @@ This register tracks review items. Listing a finding does not establish its trut
 
 | ID | Topic | Status | Current disposition | Record |
 |---|---|---|---|---|
-| CR-008 | Human development, individual autonomy, and constitutional restraint | in_review | Author clarification supports complementary principle scopes; a proposed PIA Hippocratic scope draft is linked but not promoted; D-01 authority/dependency reconciliation remains open; D-02 stewardship explanation is better supported but artifact status remains open; D-03 correction verified, closure not recorded; practical sufficiency remains unvalidated | [CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) |
+| CR-008 | Human development, individual autonomy, and constitutional restraint | closed_no_change | No additional constitutional provision warranted on the reviewed record. D-01/D-02 source-authority reconciliation and practical-effectiveness validation remain separate follow-ups; D-03 register correction is resolved. | [CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) |
 
 ## Identifier rules
 
