@@ -4,7 +4,7 @@ domain: shared
 layer: research
 authority: working
 status: active
-version: "0.4.0"
+version: "0.5.0"
 owner: knowledge-governance
 lifecycle_state: exploration
 ---
@@ -72,6 +72,13 @@ This changes the review question: the intended relationship among the principles
 
 A proposed [PIA Hippocratic Principle scope draft](../../governance/PIA_HIPPOCRATIC_PRINCIPLE.md) was then placed in the public governance directory as a working articulation of the clarified scope. The draft is explicitly not represented as the historical source or as promoted authority. This step records how the review's evidence informed a bounded documentation action while preserving unresolved provenance and authority questions.
 
+## Final disposition and closure boundary
+
+After the source crosswalk and author clarification were recorded, CR-008 received a final `closed_no_change` disposition on 2026-12-09. The review found that no additional constitutional provision was warranted on the evidence reviewed. This closes the bounded amendment question; it does not establish that the existing safeguards operate effectively in practice.
+
+The D-01 and D-02 artifact-status questions remain separate, non-blocking source-authority follow-ups. D-03's register correction is verified and its closure is recorded. Practical sufficiency remains a distinct validation question. This distinction documents a no-change decision without turning unresolved provenance or untested practice into a claim of constitutional adequacy.
+
+
 ## Limits and alternative explanations
 
 This single retrospective case cannot establish:
@@ -99,7 +106,7 @@ Such work should use appropriately scoped records and consent where human-subjec
 
 ## Relationship to CR-008
 
-[CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) examines the substantive question of human development, autonomy, and constitutional restraint. This case study examines how that question changed during review. The process record informs the finding's provenance but does not determine its formal disposition.
+[CR-008](findings/CR-008_CONSTITUTIONAL_RESTRAINT_AND_AUTONOMY.md) examines the substantive question of human development, autonomy, and constitutional restraint. This case study examines how that question changed during review and how a bounded no-change disposition was recorded. The process trace informs provenance; it does not validate practical effectiveness or determine whether the same disposition applies to other cases.
 
 ## Provenance
 
