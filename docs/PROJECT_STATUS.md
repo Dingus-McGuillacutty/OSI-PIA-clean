@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5.7"
+version: "0.5.8"
 owner: repository-governance
 lifecycle_state: validation
 last_reviewed: "2026-12-11"
@@ -76,7 +76,7 @@ research into canonical authority.
 
 Three additional public articles extend this work. *The Economy Is Doing Fine. For Whom?* examines the difference between labor-market stability and access to opportunity. *Being Seen Is Not the Same as Being Defined* and *The Profile Is Not the Person* examine the limits of capability interpretation, personal identity, and human agency. Their developmental interaction proposals remain research hypotheses, not validated interventions. These articles remain supporting explanations of active research and do not promote exploratory work into canonical authority.
 
-The proposed third installment in *The Economics of Invisible Capability*, *Hidden Talent for Whom?*, extends this discussion from employer recognition to whether newly visible capability supports opportunities that the individual considers worthwhile. It remains a research-stage interpretation, not a validated employment-screening or decision system.
+The third installment in *The Economics of Invisible Capability*, *Hidden Talent for Whom?*, has now been published. It extends the discussion from employer recognition to whether newly visible capability supports opportunities that the individual considers worthwhile. It remains a research-stage interpretation, not a validated employment-screening or decision system.
 
 Artifact metadata is now governed through a versioned machine-readable contract
 and validator-backed controlled vocabularies. Publication creation follows a
