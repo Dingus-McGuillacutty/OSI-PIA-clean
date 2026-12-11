@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5"
+version: "0.6"
 owner: publication-stewardship
 series: "The Economics of Invisible Capability"
 series_part: 3
@@ -116,9 +116,13 @@ A better recognition system should therefore do more than connect existing capab
 
 **The point is not simply to make hidden talent available to employers. It is to make capability understandable, portable, and useful to the people who possess it—throughout their lives.**
 
-## Continue the Series
+## Continue Exploring
 
-This is part 3 of *The Economics of Invisible Capability*. Read [part 1, “The Economy Is Doing Fine. For Whom?”](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/2026-11-24_the-economy-is-doing-fine-for-whom.html), or return to the [OSI-PIA article index](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/).
+**Follow the argument:** [The Economy Is Doing Fine. For Whom?](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/2026-11-24_the-economy-is-doing-fine-for-whom.html) explores a related question about who benefits from labor-market conditions.
+
+**Related perspective:** *The Person Beyond the Model* examines the limits of interpretation and the authority of the people being described. Read [Being Seen Is Not the Same as Being Defined](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/2026-11-24_being-seen-is-not-the-same-as-being-defined.html) and [The Profile Is Not the Person](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/2026-11-24_the-profile-is-not-the-person.html).
+
+Return to the [OSI-PIA article index](https://dingus-mcguillacutty.github.io/OSI-PIA-clean/publications/articles/).
 
 ## Research Boundaries
 
