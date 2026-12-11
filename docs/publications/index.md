@@ -9,7 +9,8 @@ Public-facing articles, standards, working papers, technical reports, validation
 
 ## Start Here
 
-- [Articles](articles/)
+- [Articles & Research Essays](articles/)
+- [Complete Article Library](articles/library.html) — sort published essays by article date or title
 - [Briefs and Project Updates](briefs/)
 - [Standards](standards/)
 - [Article templates](templates/README.md)
