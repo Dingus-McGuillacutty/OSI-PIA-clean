@@ -5,10 +5,10 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5.6"
+version: "0.5.7"
 owner: repository-governance
 lifecycle_state: validation
-last_reviewed: "2026-12-01"
+last_reviewed: "2026-12-11"
 review_cycle: milestone
 ---
 
@@ -25,7 +25,7 @@ linked canonical documents govern when they differ from this summary.
 ```json
 {
   "project": "OSI-PIA",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-11",
   "overall_authority": "working",
   "overall_status": "proposed",
   "production_participant_processing": "not_authorized",
@@ -76,6 +76,8 @@ research into canonical authority.
 
 Three additional public articles extend this work. *The Economy Is Doing Fine. For Whom?* examines the difference between labor-market stability and access to opportunity. *Being Seen Is Not the Same as Being Defined* and *The Profile Is Not the Person* examine the limits of capability interpretation, personal identity, and human agency. Their developmental interaction proposals remain research hypotheses, not validated interventions. These articles remain supporting explanations of active research and do not promote exploratory work into canonical authority.
 
+The proposed third installment in *The Economics of Invisible Capability*, *Hidden Talent for Whom?*, extends this discussion from employer recognition to whether newly visible capability supports opportunities that the individual considers worthwhile. It remains a research-stage interpretation, not a validated employment-screening or decision system.
+
 Artifact metadata is now governed through a versioned machine-readable contract
 and validator-backed controlled vocabularies. Publication creation follows a
 documented, reusable template path for individual articles and article series;
@@ -83,7 +85,7 @@ metadata remains an interface for interpretation, not a substitute for human
 review or stewardship.
 
 The project now maintains a living [Project Bibliography](publications/PROJECT_BIBLIOGRAPHY.md)
-with 49 article-cited source locators and seven research-candidate sources for
+with 51 article-cited source locators and seven research-candidate sources for
 PIA and OSI positioning. A working [Literature-Positioning Matrix](https://github.com/Dingus-McGuillacutty/OSI-PIA-clean/blob/main/active-research/methodology/LITERATURE_POSITIONING_MATRIX.md)
 and accompanying [PIA/OSI positioning notes](https://github.com/Dingus-McGuillacutty/OSI-PIA-clean/blob/main/active-research/notes/PIA_OSI_LITERATURE_POSITIONING_NOTES.md)
 separate established findings, recombination, and open propositions; they do
