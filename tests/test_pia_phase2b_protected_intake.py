@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from software.intake.phase2b_admin import _build_parser, _new_passphrase
 from software.intake.evidence_intake_linkage import ProtectedEvidenceIntakeLinkage
@@ -794,11 +794,63 @@ class PIAPhase2BProtectedIntakeTests(unittest.TestCase):
             {finding["code"] for finding in result["findings"]},
         )
 
-    @unittest.skipUnless(platform.system() == "Windows", "Windows control check")
-    def test_windows_dpapi_and_amsi_capabilities(self) -> None:
+    @unittest.skipUnless(platform.system() == "Windows", "Windows DPAPI check")
+    def test_windows_dpapi_round_trip(self) -> None:
         value = b"phase2b-windows-control-check"
         self.assertEqual(dpapi_unprotect(dpapi_protect(value)), value)
-        self.assertTrue(WindowsAMSIScanner().preflight().accepted)
+
+    def test_windows_amsi_scanner_accepts_clean_provider_response(self) -> None:
+        amsi = Mock()
+        amsi.AmsiInitialize.return_value = 0
+
+        def scan_clean(*args: object) -> int:
+            result_pointer = args[5]
+            result_pointer._obj.value = 0
+            return 0
+
+        amsi.AmsiScanBuffer.side_effect = scan_clean
+        with (
+            patch(
+                "software.intake.phase2b_security.platform.system",
+                return_value="Windows",
+            ),
+            patch(
+                "software.intake.phase2b_security.ctypes.WinDLL",
+                return_value=amsi,
+                create=True,
+            ),
+        ):
+            result = WindowsAMSIScanner().preflight()
+
+        self.assertTrue(result.accepted)
+        self.assertEqual(result.provider, "windows-amsi")
+        amsi.AmsiInitialize.assert_called_once()
+        amsi.AmsiScanBuffer.assert_called_once()
+        amsi.AmsiUninitialize.assert_called_once()
+
+    def test_windows_amsi_scanner_fails_closed_when_provider_unavailable(self) -> None:
+        amsi = Mock()
+        amsi.AmsiInitialize.return_value = 0
+        amsi.AmsiScanBuffer.return_value = 0x80070015
+
+        with (
+            patch(
+                "software.intake.phase2b_security.platform.system",
+                return_value="Windows",
+            ),
+            patch(
+                "software.intake.phase2b_security.ctypes.WinDLL",
+                return_value=amsi,
+                create=True,
+            ),
+        ):
+            with self.assertRaisesRegex(
+                LocalIntakeError,
+                "HRESULT 0x80070015",
+            ):
+                WindowsAMSIScanner().preflight()
+
+        amsi.AmsiUninitialize.assert_called_once()
 
     def test_protected_server_requires_login_and_csrf(self) -> None:
         server = create_server(self.store, port=0)
