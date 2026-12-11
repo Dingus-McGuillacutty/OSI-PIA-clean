@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.12"
+version: "1.13"
 owner: publication-stewardship
 description: "Published essays organized as curated argument paths and overlapping research themes, with a sortable complete article library."
 ---
@@ -90,7 +90,7 @@ What systems can legitimately know about people, and where interpretation must y
 
 ## Complete Article Library
 
-Browse all published essays in one list and choose an order: chronological by article date or alphabetical by title. The archive distinguishes article dates from publication dates where both are known.
+Browse all published essays in one list and choose an order: chronological by publication date or alphabetical by title.
 
 [Browse and sort the complete article library](library.html)
 
