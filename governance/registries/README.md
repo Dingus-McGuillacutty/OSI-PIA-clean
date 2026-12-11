@@ -4,7 +4,7 @@ domain: shared
 layer: governance
 authority: canonical
 status: active
-version: "1.34"
+version: "1.35"
 owner: repository-governance
 ---
 
@@ -31,7 +31,7 @@ IDs and one common field order.
 
 | Artifact ID | Name | Domain | Layer | Authority | Status | Owner | Version | Canonical Location | Depends On |
 |---|---|---|---|---|---|---|---|---|---|
-| `registry-catalog-001` | Repository Registry Catalog | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.34` | [Registry Catalog](README.md) | `standard-registry-001` |
+| `registry-catalog-001` | Repository Registry Catalog | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.35` | [Registry Catalog](README.md) | `standard-registry-001` |
 | `standard-registry-001` | Registry Standard | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.1` | [Registry Standard](REGISTRY_STANDARD.md) | `repo-conventions-001` |
 | `registry-adr-001` | ADR Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.1` | [ADR Registry](ADR_REGISTRY.md) | `standard-registry-001` |
 | `registry-architecture-001` | Architecture Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.10` | [Architecture Registry](ARCHITECTURE_REGISTRY.md) | `standard-registry-001` |
@@ -41,7 +41,7 @@ IDs and one common field order.
 | `registry-graph-001` | Graph Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.4` | [Graph Registry](GRAPH_REGISTRY.md) | `standard-registry-001` |
 | `registry-ontology-001` | Ontology Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.2` | [Ontology Registry](ONTOLOGY_REGISTRY.md) | `standard-registry-001` |
 | `registry-principle-001` | Principle Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.4` | [Principle Registry](PRINCIPLE_REGISTRY.md) | `standard-registry-001` |
-| `registry-publication-001` | Publication Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `2.11` | [Publication Registry](PUBLICATION_REGISTRY.md) | `standard-registry-001` |
+| `registry-publication-001` | Publication Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `2.12` | [Publication Registry](PUBLICATION_REGISTRY.md) | `standard-registry-001` |
 | `registry-research-001` | Research Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.14` | [Research Registry](RESEARCH_REGISTRY.md) | `standard-registry-001` |
 | `registry-software-001` | Software Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.8` | [Software Registry](SOFTWARE_REGISTRY.md) | `standard-registry-001` |
 | `registry-standard-001` | Standard Registry | `shared` | `governance` | `canonical` | `active` | `repository-governance` | `1.3` | [Standard Registry](STANDARD_REGISTRY.md) | `standard-registry-001` |
