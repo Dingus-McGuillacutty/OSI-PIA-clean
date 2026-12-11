@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.9"
+version: "1.10"
 owner: publication-stewardship
 description: "Public essays grouped into series and topic categories covering labor-market access, capability recognition, professional identity, organizational systems, and human-centered AI."
 ---
@@ -24,7 +24,7 @@ Essays on who benefits when capability becomes visible and how recognition
 relates to meaningful opportunity.
 
 - **Part 1:** [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html)
-- **Part 3 — proposed:** [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
+- **Part 3:** [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
 
 ### The Person Beyond the Model
 

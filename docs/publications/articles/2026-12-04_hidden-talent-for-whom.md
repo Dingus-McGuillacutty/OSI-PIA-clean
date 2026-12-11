@@ -4,8 +4,8 @@ title: "Hidden Talent for Whom?"
 domain: shared
 layer: publication
 authority: supporting
-status: proposed
-version: "0.4"
+status: active
+version: "0.5"
 owner: publication-stewardship
 series: "The Economics of Invisible Capability"
 series_part: 3
