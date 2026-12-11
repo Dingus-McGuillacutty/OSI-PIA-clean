@@ -5,9 +5,9 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.11"
+version: "1.12"
 owner: publication-stewardship
-description: "Published essays organized as curated argument paths, overlapping research themes, and complete chronological and alphabetical archives."
+description: "Published essays organized as curated argument paths and overlapping research themes, with a sortable complete article library."
 ---
 
 # OSI-PIA Articles & Research Essays
@@ -90,43 +90,10 @@ What systems can legitimately know about people, and where interpretation must y
 
 ## Complete Article Library
 
-Every published essay appears in both indexes below. The archive is independent of the curated arguments and themes.
+Browse all published essays in one list and choose an order: chronological by article date or alphabetical by title. The archive distinguishes article dates from publication dates where both are known.
 
-### Chronological
+[Browse and sort the complete article library](library.html)
 
-- **December 4, 2026:** [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
-- **November 24, 2026:** [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html); [Being Seen Is Not the Same as Being Defined](2026-11-24_being-seen-is-not-the-same-as-being-defined.html); [The Profile Is Not the Person](2026-11-24_the-profile-is-not-the-person.html)
-- **October 1, 2026:** [You Can't Find Work, and Companies Can't Find Workers, Because the Labor Market Can't Read People](2026-10-01_labor-market-cant-read-people.html)
-- **September 16, 2026:** [Temporal Authority](2026-09-16_temporal-authority.html); [Capability Infrastructure Should Belong to the People It Describes](2026-09-16_capability-infrastructure-belongs-to-people.html)
-- **September 11, 2026:** [When the Gate Is Right and Still Wrong](2026-09-11_when-the-gate-is-right-and-still-wrong.html)
-- **September 10, 2026:** [The False Negative Stack](2026-09-10_false-negative-stack.html); [Access Is Not Authority](2026-09-10_access-is-not-authority.html)
-- **September 3, 2026:** [What PIA/PCA Is Trying to Build](2026-09-03_what-pia-pca-is-trying-to-build.html); [What OSI Is Trying to Measure](2026-09-03_what-osi-is-trying-to-measure.html)
-- **August 29, 2026:** [Hidden Workers and Capability Leakage](2026-08-29_hidden-workers-capability-leakage.html); [The Wrong Metrics Are Steering the System](2026-08-29_wrong-metrics-steering-system.html); [The Future Is Not the Perfect Resume](2026-08-29_future-not-perfect-resume.html); [Poking a Hole in the Fog of ATS War](2026-08-29_poking-hole-ats-war.html)
-- **August 18, 2026:** [Real Capability vs. Manufactured Polish](2026-08-18_real-capability-vs-manufactured-polish.html)
-- **August 13, 2026:** [The False Negative Machine](2026-08-13_false-negative-machine.html)
-- **August 11, 2026:** [Hiring Does Not Have a Talent Problem. It Has a Translation Problem.](2026-08-11_hiring-translation-problem.html)
-
-### Alphabetical
-
-- [Access Is Not Authority](2026-09-10_access-is-not-authority.html)
-- [Being Seen Is Not the Same as Being Defined](2026-11-24_being-seen-is-not-the-same-as-being-defined.html)
-- [Capability Infrastructure Should Belong to the People It Describes](2026-09-16_capability-infrastructure-belongs-to-people.html)
-- [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
-- [Hidden Workers and Capability Leakage](2026-08-29_hidden-workers-capability-leakage.html)
-- [Hiring Does Not Have a Talent Problem. It Has a Translation Problem.](2026-08-11_hiring-translation-problem.html)
-- [Poking a Hole in the Fog of ATS War](2026-08-29_poking-hole-ats-war.html)
-- [Real Capability vs. Manufactured Polish](2026-08-18_real-capability-vs-manufactured-polish.html)
-- [Temporal Authority](2026-09-16_temporal-authority.html)
-- [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html)
-- [The False Negative Machine](2026-08-13_false-negative-machine.html)
-- [The False Negative Stack](2026-09-10_false-negative-stack.html)
-- [The Future Is Not the Perfect Resume](2026-08-29_future-not-perfect-resume.html)
-- [The Profile Is Not the Person](2026-11-24_the-profile-is-not-the-person.html)
-- [The Wrong Metrics Are Steering the System](2026-08-29_wrong-metrics-steering-system.html)
-- [When the Gate Is Right and Still Wrong](2026-09-11_when-the-gate-is-right-and-still-wrong.html)
-- [What OSI Is Trying to Measure](2026-09-03_what-osi-is-trying-to-measure.html)
-- [What PIA/PCA Is Trying to Build](2026-09-03_what-pia-pca-is-trying-to-build.html)
-- [You Can't Find Work, and Companies Can't Find Workers, Because the Labor Market Can't Read People](2026-10-01_labor-market-cant-read-people.html)
 ## Publication Boundary
 
 These articles are public-facing interpretations of OSI-PIA research and development. They do not include private participant data, restricted participant signatures, contact information, identifiable participant narratives, or confidential source material unless separately approved for publication.
