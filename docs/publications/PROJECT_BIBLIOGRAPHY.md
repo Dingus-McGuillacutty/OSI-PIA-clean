@@ -5,10 +5,10 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.4"
+version: "0.5"
 owner: publication-stewardship
 lifecycle_state: stewardship
-last_reviewed: "2026-09-16"
+last_reviewed: "2026-12-11"
 review_cycle: milestone
 ---
 
@@ -83,12 +83,13 @@ the OSI-PIA formulation is either novel or already established.
 | [The Economy Is Doing Fine. For Whom?](articles/2026-11-24_the-economy-is-doing-fine-for-whom.md) | Federal Reserve and Bureau of Labor Statistics sources on labor-market conditions and mobility |
 | [Being Seen Is Not the Same as Being Defined](articles/2026-11-24_being-seen-is-not-the-same-as-being-defined.md) | Conceptual sources on human classification and algorithmic identity |
 | [The Profile Is Not the Person](articles/2026-11-24_the-profile-is-not-the-person.md) | UNESCO and NIST guidance on human autonomy and AI risk |
+| [Hidden Talent for Whom?](articles/2026-12-04_hidden-talent-for-whom.md) | `src-001`, `src-057`, `src-058` |
 
 ## Research, policy, and primary guidance
 
 | ID | Source and locator | Cited in |
 |---|---|---|
-| `src-001` | [Harvard Business School — Hidden Workers research page](https://www.hbs.edu/managing-the-future-of-work/research/hidden-workers-untapped-talent) | Translation Problem |
+| `src-001` | [Harvard Business School — Hidden Workers research page](https://www.hbs.edu/managing-the-future-of-work/research/hidden-workers-untapped-talent) | Translation Problem; Hidden Talent for Whom? |
 | `src-002` | [Harvard Business School — Hidden Workers report PDF](https://www.hbs.edu/managing-the-future-of-work/Documents/research/hiddenworkers09032021.pdf) | Hidden Workers; What OSI Is Trying to Measure |
 | `src-003` | [Accenture — Uncover missed talent pools](https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/accenture-uncover-missed-talent-pools-improve-diversity.pdf) | Translation Problem |
 | `src-004` | [arXiv — paper 2605.27371](https://arxiv.org/abs/2605.27371) | False Negative Machine |
@@ -110,6 +111,8 @@ the OSI-PIA formulation is either novel or already established.
 | `src-054` | [Oxford Academic — Ian Hacking, “The Looping Effects of Human Kinds”](https://academic.oup.com/book/26284/chapter/194529638) | Being Seen Is Not the Same as Being Defined |
 | `src-055` | [Theory, Culture & Society — John Cheney-Lippold, “A New Algorithmic Identity: Soft Biopolitics and the Modulation of Control”](https://doi.org/10.1177/0263276411424420) | Being Seen Is Not the Same as Being Defined |
 | `src-056` | [UNESCO — Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) | The Profile Is Not the Person |
+| `src-057` | [Burning Glass Institute and Harvard Business School — *Skills-Based Hiring: The Long Road from Pronouncements to Practice*](https://www.burningglassinstitute.org/research/skills-based-hiring-the-long-road-from-pronouncements-to-practice) | Hidden Talent for Whom? |
+| `src-058` | [OECD — *A Skills-First Labour Market*](https://www.oecd.org/en/publications/a-skills-first-labour-market_2e1b85f0-en.html) | Hidden Talent for Whom? |
 
 ## Hiring, ATS, and labor-market commentary
 
@@ -186,6 +189,8 @@ ranking and does not imply that the source has been reviewed.
 | `src-049`, `src-050`, `src-052`, `src-053` | Federal Reserve institutional research or commentary | `cited-unassessed` |
 | `src-051` | Primary statistical release | `cited-unassessed` |
 | `src-054` | Theoretical book chapter | `cited-unassessed` |
+| `src-057` | University/think-tank research report | `cited-unassessed` |
+| `src-058` | Intergovernmental research report | `cited-unassessed` |
 | `src-055` | Scholarly journal article | `cited-unassessed` |
 | `src-056` | Intergovernmental ethics guidance | `cited-unassessed` |
 | `src-015`, `src-016`, `src-017`, `src-018`, `src-019`, `src-020`, `src-022`, `src-023`, `src-024`, `src-026`, `src-030`, `src-031` | Practitioner, vendor, or conceptual commentary | `cited-unassessed` |
