@@ -4,7 +4,7 @@ domain: shared
 layer: governance
 authority: canonical
 status: active
-version: "2.14"
+version: "2.15"
 owner: repository-governance
 ---
 
@@ -26,7 +26,7 @@ Registry.
 | `publication-research-index-001` | OSI-PIA Research Index | `shared` | `publication` | `supporting` | `active` | `repository-governance` | `1.2` | [Research](../../docs/research-standards/README.md) | `standard-publication-001` |
 | `publication-repository-link-001` | OSI-PIA Repository Link | `shared` | `publication` | `supporting` | `active` | `repository-governance` | `1.0` | [Repository](../../docs/REPOSITORY.md) | `standard-publication-001` |
 | `publication-articles-index-001` | OSI-PIA Articles Index | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `1.13` | [Articles](../../docs/publications/articles/index.md) | `standard-publication-001` |
-| `publication-article-library-001` | Complete Article Library | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `1.1` | [Article Library](../../docs/publications/articles/library.md) | `standard-publication-001` |
+| `publication-article-library-001` | Complete Article Library | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `1.2` | [Article Library](../../docs/publications/articles/library.md) | `standard-publication-001` |
 | `publication-briefs-index-001` | OSI-PIA Briefs and Project Updates | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `1.0` | [Briefs and Project Updates](../../docs/publications/briefs/index.md) | `standard-publication-001` |
 | `publication-article-hiring-translation-001` | Hiring Does Not Have a Talent Problem. It Has a Translation Problem. | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.1` | [Hiring translation article](../../docs/publications/articles/2026-08-11_hiring-translation-problem.md) | `standard-publication-001` |
 | `publication-article-false-negative-001` | The False Negative Machine | `shared` | `publication` | `supporting` | `active` | `publication-stewardship` | `0.1` | [False Negative Machine](../../docs/publications/articles/2026-08-13_false-negative-machine.md) | `standard-publication-001` |
