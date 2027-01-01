@@ -4,8 +4,7 @@ title: "The Business of Becoming Employable"
 domain: shared
 layer: publication
 authority: supporting
-status: proposed
-lifecycle_state: draft
+status: active
 version: "0.3"
 owner: publication-stewardship
 series: "The Economics of Invisible Capability"
