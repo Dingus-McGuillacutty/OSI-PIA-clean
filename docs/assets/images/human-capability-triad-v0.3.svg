@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+  <title id="title">The Human Capability Triad</title>
+  <desc id="desc">Three overlapping circles for prospective workers, employed workers, and employers. Their shared center reads Human relationships and capability. These are overlapping positions people may occupy, not separate populations or fixed identities.</desc>
+  <rect width="900" height="660" fill="#ffffff"/>
+  <circle cx="320" cy="242" r="210" fill="#b9d9ef" fill-opacity="0.64" stroke="#2c6992" stroke-width="3"/>
+  <circle cx="580" cy="242" r="210" fill="#f6d6a1" fill-opacity="0.63" stroke="#a77325" stroke-width="3"/>
+  <circle cx="450" cy="411" r="210" fill="#a6d8c8" fill-opacity="0.56" stroke="#33836b" stroke-width="3"/>
+  <g fill="#1e3542" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="27" font-weight="600">
+    <text x="249" y="151">Prospective</text>
+    <text x="249" y="184">workers</text>
+    <text x="651" y="151">Employed</text>
+    <text x="651" y="184">workers</text>
+    <text x="450" y="535">Employers</text>
+  </g>
+  <ellipse cx="450" cy="313" rx="142" ry="73" fill="#ffffff" fill-opacity="0.96" stroke="#6a7b88" stroke-width="2"/>
+  <g fill="#263946" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="23" font-weight="600">
+    <text x="450" y="304">Human relationships</text>
+    <text x="450" y="335">and capability</text>
+  </g>
+</svg>
