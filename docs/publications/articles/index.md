@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.13"
+version: "1.14"
 owner: publication-stewardship
 description: "Published essays organized as curated argument paths and overlapping research themes, with a sortable complete article library."
 ---
@@ -25,6 +25,7 @@ These curated reading paths develop connected propositions across essays. The or
 How labor markets recognize capability, who bears the costs of becoming employable, and whether greater visibility creates meaningful opportunity.
 
 - [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html)
+- [The Business of Becoming Employable](2027-01-01_the-business-of-becoming-employable.html)
 - [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
 
 ### The Person Beyond the Model
@@ -46,6 +47,7 @@ What systems can legitimately know about people, and where interpretation must y
 - [You Can't Find Work, and Companies Can't Find Workers, Because the Labor Market Can't Read People](2026-10-01_labor-market-cant-read-people.html)
 - [The Economy Is Doing Fine. For Whom?](2026-11-24_the-economy-is-doing-fine-for-whom.html)
 - [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
+- [The Business of Becoming Employable](2027-01-01_the-business-of-becoming-employable.html)
 
 ### Professional Identity
 
@@ -87,6 +89,7 @@ What systems can legitimately know about people, and where interpretation must y
 - [Hidden Workers and Capability Leakage](2026-08-29_hidden-workers-capability-leakage.html)
 - [Capability Infrastructure Should Belong to the People It Describes](2026-09-16_capability-infrastructure-belongs-to-people.html)
 - [Hidden Talent for Whom?](2026-12-04_hidden-talent-for-whom.html)
+- [The Business of Becoming Employable](2027-01-01_the-business-of-becoming-employable.html)
 
 ## Complete Article Library
 
