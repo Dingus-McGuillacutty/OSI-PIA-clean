@@ -78,7 +78,7 @@ Three additional public articles extend this work. *The Economy Is Doing Fine. F
 
 The third installment in *The Economics of Invisible Capability*, *Hidden Talent for Whom?*, has now been published. It extends the discussion from employer recognition to whether newly visible capability supports opportunities that the individual considers worthwhile. It remains a research-stage interpretation, not a validated employment-screening or decision system.
 
-A draft of *The Business of Becoming Employable* (Article 2, version 0.3) is prepared for editorial and governance review. It is not published, does not appear in the date-sorted article library, and does not change the public article count.
+*The Business of Becoming Employable* (Article 2, version 0.3) was published on January 1, 2027. It introduces the Human Capability Triad as a provisional descriptive lens and remains a research-stage interpretation, not a validated employment-screening or decision system.
 
 Artifact metadata is now governed through a versioned machine-readable contract
 and validator-backed controlled vocabularies. Publication creation follows a
