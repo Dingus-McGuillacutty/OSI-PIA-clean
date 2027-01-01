@@ -5,7 +5,7 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "1.2"
+version: "1.3"
 owner: publication-stewardship
 description: "Sortable chronological or alphabetical archive of published OSI-PIA articles."
 ---
@@ -24,6 +24,7 @@ Choose one sort order for the same complete list. Each entry shows its publicati
 If scripting is unavailable, the list remains in newest-first chronological order.
 
 <ul id="article-list">
+  <li data-title="The Business of Becoming Employable" data-date="2027-01-01"><a href="2027-01-01_the-business-of-becoming-employable.html">The Business of Becoming Employable</a> — <time datetime="2027-01-01">January 1, 2027</time></li>
   <li data-title="Hidden Talent for Whom?" data-date="2026-12-11"><a href="2026-12-04_hidden-talent-for-whom.html">Hidden Talent for Whom?</a> — <time datetime="2026-12-11">December 11, 2026</time></li>
   <li data-title="The Economy Is Doing Fine. For Whom?" data-date="2026-11-24"><a href="2026-11-24_the-economy-is-doing-fine-for-whom.html">The Economy Is Doing Fine. For Whom?</a> — <time datetime="2026-11-24">November 24, 2026</time></li>
   <li data-title="Being Seen Is Not the Same as Being Defined" data-date="2026-11-24"><a href="2026-11-24_being-seen-is-not-the-same-as-being-defined.html">Being Seen Is Not the Same as Being Defined</a> — <time datetime="2026-11-24">November 24, 2026</time></li>
