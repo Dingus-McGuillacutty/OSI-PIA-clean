@@ -5,10 +5,10 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5"
+version: "0.6"
 owner: publication-stewardship
 lifecycle_state: stewardship
-last_reviewed: "2026-12-11"
+last_reviewed: "2027-01-01"
 review_cycle: milestone
 ---
 
@@ -60,11 +60,11 @@ Use the [Literature-Positioning Matrix](../../active-research/methodology/LITERA
 to compare research traditions without treating a familiar label as proof that
 the OSI-PIA formulation is either novel or already established.
 
-**Bibliography review date:** 2026-09-16  
+**Bibliography review date:** 2027-01-01  
 **Source scope:** public article citations in the clean repository  
-**Article-cited source locators indexed:** 49
+**Article-cited source locators indexed:** 54
 **Research-candidate source locators indexed:** 7
-**Total external source locators indexed:** 56
+**Total external source locators indexed:** 61
 
 ## Article citation map
 
@@ -84,6 +84,7 @@ the OSI-PIA formulation is either novel or already established.
 | [Being Seen Is Not the Same as Being Defined](articles/2026-11-24_being-seen-is-not-the-same-as-being-defined.md) | Conceptual sources on human classification and algorithmic identity |
 | [The Profile Is Not the Person](articles/2026-11-24_the-profile-is-not-the-person.md) | UNESCO and NIST guidance on human autonomy and AI risk |
 | [Hidden Talent for Whom?](articles/2026-12-04_hidden-talent-for-whom.md) | `src-001`, `src-057`, `src-058` |
+| [The Business of Becoming Employable](articles/2027-01-01_the-business-of-becoming-employable.md) | `src-059`, `src-060`, `src-061`, `src-062`, `src-063` |
 
 ## Research, policy, and primary guidance
 
@@ -113,6 +114,11 @@ the OSI-PIA formulation is either novel or already established.
 | `src-056` | [UNESCO — Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) | The Profile Is Not the Person |
 | `src-057` | [Burning Glass Institute and Harvard Business School — *Skills-Based Hiring: The Long Road from Pronouncements to Practice*](https://www.burningglassinstitute.org/research/skills-based-hiring-the-long-road-from-pronouncements-to-practice) | Hidden Talent for Whom? |
 | `src-058` | [OECD — *A Skills-First Labour Market*](https://www.oecd.org/en/publications/a-skills-first-labour-market_2e1b85f0-en.html) | Hidden Talent for Whom? |
+| `src-059` | [OECD — *Education at a Glance 2025: OECD Indicators*](https://www.oecd.org/en/publications/education-at-a-glance-2025_1c0d9c79-en.html) | The Business of Becoming Employable |
+| `src-060` | [U.S. Department of Labor — Registered Apprenticeship Program](https://www.apprenticeship.gov/employers/registered-apprenticeship-program) | The Business of Becoming Employable |
+| `src-061` | [American Academy of Professional Coders — Continuing Education Unit Policy](https://www.aapc.com/medical-coding-education/help/) | The Business of Becoming Employable |
+| `src-062` | [National Council of Architectural Registration Boards — Continuing Education for Architects](https://www.ncarb.org/ncarb-certificate/continuing-education) | The Business of Becoming Employable |
+| `src-063` | [OECD — *Trends in Adult Learning: New Data from the 2023 Survey of Adult Skills*](https://www.oecd.org/en/publications/trends-in-adult-learning_ec0624a6-en.html) | The Business of Becoming Employable |
 
 ## Hiring, ATS, and labor-market commentary
 
@@ -190,7 +196,10 @@ ranking and does not imply that the source has been reviewed.
 | `src-051` | Primary statistical release | `cited-unassessed` |
 | `src-054` | Theoretical book chapter | `cited-unassessed` |
 | `src-057` | University/think-tank research report | `cited-unassessed` |
-| `src-058` | Intergovernmental research report | `cited-unassessed` |
+| `src-058`, `src-059`, `src-063` | Intergovernmental research report | `cited-unassessed` |
+| `src-060` | U.S. government program guidance | `cited-unassessed` |
+| `src-061` | Professional association continuing-education policy | `cited-unassessed` |
+| `src-062` | Professional regulatory organization guidance | `cited-unassessed` |
 | `src-055` | Scholarly journal article | `cited-unassessed` |
 | `src-056` | Intergovernmental ethics guidance | `cited-unassessed` |
 | `src-015`, `src-016`, `src-017`, `src-018`, `src-019`, `src-020`, `src-022`, `src-023`, `src-024`, `src-026`, `src-030`, `src-031` | Practitioner, vendor, or conceptual commentary | `cited-unassessed` |
