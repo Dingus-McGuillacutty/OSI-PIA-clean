@@ -60,7 +60,7 @@ Use the [Literature-Positioning Matrix](../../active-research/methodology/LITERA
 to compare research traditions without treating a familiar label as proof that
 the OSI-PIA formulation is either novel or already established.
 
-**Bibliography review date:** 2027-01-01  
+**Bibliography review date:** 2027-01-01
 **Source scope:** public article citations in the clean repository  
 **Article-cited source locators indexed:** 54
 **Research-candidate source locators indexed:** 7
