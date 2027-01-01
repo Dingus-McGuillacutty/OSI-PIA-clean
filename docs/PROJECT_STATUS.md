@@ -5,10 +5,10 @@ domain: shared
 layer: publication
 authority: supporting
 status: active
-version: "0.5.8"
+version: "0.5.9"
 owner: repository-governance
 lifecycle_state: validation
-last_reviewed: "2026-12-11"
+last_reviewed: "2027-01-01"
 review_cycle: milestone
 ---
 
@@ -25,7 +25,7 @@ linked canonical documents govern when they differ from this summary.
 ```json
 {
   "project": "OSI-PIA",
-  "as_of": "2026-12-11",
+  "as_of": "2027-01-01",
   "overall_authority": "working",
   "overall_status": "proposed",
   "production_participant_processing": "not_authorized",
@@ -50,7 +50,7 @@ linked canonical documents govern when they differ from this summary.
 
 ## Current Public Status
 
-As of December 2026, OSI-PIA has an active public GitHub Pages site, a
+As of January 2027, OSI-PIA has an active public GitHub Pages site, a
 published public article series, documentation assurance records, registry and
 link validation, and an enabled public discussion channel. The project remains
 an active research and development system. It is not a production hiring,
@@ -77,6 +77,8 @@ research into canonical authority.
 Three additional public articles extend this work. *The Economy Is Doing Fine. For Whom?* examines the difference between labor-market stability and access to opportunity. *Being Seen Is Not the Same as Being Defined* and *The Profile Is Not the Person* examine the limits of capability interpretation, personal identity, and human agency. Their developmental interaction proposals remain research hypotheses, not validated interventions. These articles remain supporting explanations of active research and do not promote exploratory work into canonical authority.
 
 The third installment in *The Economics of Invisible Capability*, *Hidden Talent for Whom?*, has now been published. It extends the discussion from employer recognition to whether newly visible capability supports opportunities that the individual considers worthwhile. It remains a research-stage interpretation, not a validated employment-screening or decision system.
+
+A draft of *The Business of Becoming Employable* (Article 2, version 0.3) is prepared for editorial and governance review. It is not published, does not appear in the date-sorted article library, and does not change the public article count.
 
 Artifact metadata is now governed through a versioned machine-readable contract
 and validator-backed controlled vocabularies. Publication creation follows a
